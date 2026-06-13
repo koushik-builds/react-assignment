@@ -1,0 +1,37 @@
+.page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: #f7f8f9;
+}
+
+.mobile-card {
+  width: 375px;
+  padding: 30px;
+  background: white;
+}
+
+.mobile-card h1 {
+  margin-bottom: 20px;
+}
+
+.mobile-card input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+
+.mobile-card button {
+  width: 100%;
+  padding: 12px;
+  background: #6c25ff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+}
